@@ -1,0 +1,36 @@
+# Tubble debugging
+
+cities = ("New York","Cape Town","London","Cairo")
+countries = ("Tunisia","Egypt","Mexico")
+print(cities(1))
+cities_and_countries = {cities+countries}
+print(cities_and_countries)
+print(length(cities))
+
+
+
+# Lists debugging
+
+ingredients = ["cheese","bread","bacon"]
+ingredients.add("eggs")
+print(ingredients[len(ingredients)])
+steve = ["Steve","Doe",26, "Developer", ["python","javascript","html","css"]]
+a = ingredients.sort()
+print(a)
+steve.del[0]
+
+
+
+# Dictionaries debugging
+
+user = {
+    "name": "Jane Doe",
+    "age": 25,
+    "number": 277597650987
+
+}
+
+print(user[name])
+user["age"]==26
+
+print(user)
