@@ -1,4 +1,4 @@
-import tkinter as tk
+from tkinter import *
 import random
 time_passed = 0
 running = False
@@ -46,7 +46,7 @@ def start(event):
     running = True
     update_timer()
 
-root = tk.Tk()
+root = Tk()
 root.title("Speed Typing Test")
 root.configure(bg="#5d057a")
 
@@ -55,19 +55,19 @@ screen_h = 500
 
 root.geometry(f"{screen_w}x{screen_h}")
 
-heading = tk.Label(root, text="Typing Speed Test", font=("Arial", 16, "bold"))
+heading = Label(root, text="Typing Speed Test", font=("Arial", 16, "bold"))
 heading.place(relx=0.5, rely=0.05, anchor="center")
 
-word_out = tk.Label(root, text="Word Here", font=("Arial", 14, "bold"))
+word_out = Label(root, text="Word Here", font=("Arial", 14, "bold"))
 word_out.place(relx=0.5, rely=0.15, anchor="center")
 
-entry = tk.Entry(root)
+entry = Entry(root)
 entry.place(relx=0.5, rely=0.25, anchor="center")
 
-info = tk.Label(root, text="Press Alt+a to start", font=("Arial", 14, "bold"))
+info = Label(root, text="Press Alt+a to start", font=("Arial", 14, "bold"))
 info.place(relx=0.5, rely=0.35, anchor="center")
 
-time_out = tk.Label(root, text="Time", font=("Arial", 14, "bold"))
+time_out = Label(root, text="Time", font=("Arial", 14, "bold"))
 time_out.place(relx=0.5, rely=0.45, anchor="center")
 
 root.bind("<Alt-a>", start)
