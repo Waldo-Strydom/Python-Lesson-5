@@ -14,12 +14,15 @@ print(length(cities))
 ingredients = ["cheese","bread","bacon"]
 ingredients.add("eggs")
 print(ingredients[len(ingredients)])
+
 steve = ["Steve","Doe",26, "Developer", ["python","javascript","html","css"]]
 a = ingredients.sort()
 print(a)
 steve.del[0]
 
 
+# var = should use sorted
+otherwise just print(ingredients)
 
 # Dictionaries debugging
 
